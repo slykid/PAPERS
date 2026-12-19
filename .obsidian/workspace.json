@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "book/SUMMARY.md",
+                "file": "Templates/Impl.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SUMMARY"
+              "title": "Impl"
             }
           }
         ]
@@ -215,8 +215,11 @@
   },
   "active": "5dddc5ba348b6a17",
   "lastOpenFiles": [
-    "Papers/Paper.md",
+    "Templates/Session.md",
+    "Templates/Impl.md",
+    "Templates/Concept.md",
     "book/SUMMARY.md",
+    "Papers/Paper.md",
     "book",
     "무제.canvas",
     "book.toml.md",
