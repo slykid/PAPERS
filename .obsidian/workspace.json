@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Impl/Impl.md",
+                "file": "book/SUMMARY.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Impl"
+              "title": "SUMMARY.md"
             }
           }
         ]
@@ -213,12 +213,17 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ee7f0a69880829ec",
+  "active": "487f8e9c77444351",
   "lastOpenFiles": [
-    "Sessions/Session.md",
-    "Impl/Impl.md",
-    "Concepts/Concept.md",
     "Papers/Paper.md",
+    "book/SUMMARY.md.md",
+    "book",
+    "무제.canvas",
+    "book.toml.md",
+    "book.toml",
+    "Impl/Impl.md",
+    "Sessions/Session.md",
+    "Concepts/Concept.md",
     "00 MOC.md",
     "Impl",
     "Templates/Paper.md",
@@ -229,7 +234,6 @@
     "0. 논문 읽고 정리하는 법.md",
     "templates/Zotero Template",
     "templates",
-    "Source/Proximal Policy Optimization.pdf",
-    "Source"
+    "Source/Proximal Policy Optimization.pdf"
   ]
 }

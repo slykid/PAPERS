@@ -1,0 +1,8 @@
+[book]
+title = "PAPERS Notes"
+authors = ["slykid"]
+language = "ko"
+src = "book"
+
+[output.html]
+git-repository-url = "https://github.com/slykid/PAPERS"
